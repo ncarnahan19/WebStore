@@ -1,0 +1,15 @@
+.upperMenuSpace {
+  margin-top: 250px;
+}
+
+.paragraphStyle {
+  margin-left:   25%;
+  margin-right:  25%;
+}
+
+.compactList 
+{
+    margin: 0;      /* Removes default top/bottom margins */
+    padding: 0;     /* Removes default left padding (indentation) */
+    list-style: none; /* Optional: removes bullets if a pure compact look is desired */
+}
